@@ -1,0 +1,40 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.box{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    font-family: "montserrat";
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: 10px 5px 10px 5px;
+    border-radius: 10px;
+    box-shadow: 4px 3px 10px 1px;
+}
+
+#cursor{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: aqua;
+    position: absolute;
+}
